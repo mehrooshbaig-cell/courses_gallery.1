@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Deep Learning & CNNs",
+    "category": "AI",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "image": "./images/course.1.png"
+  },
+  {
+    "id": 2,
+    "title": "Responsive Web with CSS Grid",
+    "category": "Web",
+    "level": "Beginner",
+    "duration": "3 Weeks",
+    "image": "./images/course-2.png"
+  },
+  {
+    "id": 3,
+    "title": "Flutter Mobile UI Fundamentals",
+    "category": "Mobile",
+    "level": "Beginner",
+    "duration": "4 Weeks",
+    "image": "./images/course-3.png"
+  },
+  {
+    "id": 4,
+    "title": "Python for Data & ML",
+    "category": "AI",
+    "level": "Beginner",
+    "duration": "5 Weeks",
+    "image": "./images/course-4.png"
+  },
+  {
+    "id": 5,
+    "title": "Modern JavaScript & DOM",
+    "category": "Web",
+    "level": "Beginner",
+    "duration": "4 Weeks",
+    "image": "./images/course-5.png"
+  },
+  {
+    "id": 6,
+    "title": "TensorFlow Lite on Mobile",
+    "category": "Mobile",
+    "level": "Intermediate",
+    "duration": "5 Weeks",
+    "image": "./images/course-6.png"
+  },
+  {
+    "id": 7,
+    "title": "Transfer Learning & Fine-Tuning",
+    "category": "AI",
+    "level": "Intermediate",
+    "duration": "4 Weeks",
+    "image": "./images/course-7.png"
+  },
+  {
+    "id": 8,
+    "title": "Flexbox & Responsive Layouts",
+    "category": "Web",
+    "level": "Beginner",
+    "duration": "2 Weeks",
+    "image": "./images/course-8.png"
+  }
+]

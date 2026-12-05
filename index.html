@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top-bar">
+      <h1>Courses</h1>
+      <button
+        id="theme-toggle"
+        type="button"
+        class="theme-btn"
+        aria-pressed="false"
+        aria-label="Switch to dark mode"
+      >
+        Dark Mode
+      </button>
+    </header>
+
+    <div id="filters" class="filters" role="group" aria-label="Course category filters">
+      <button
+        type="button"
+        class="filter-btn active"
+        data-category="All"
+        aria-pressed="true"
+        aria-label="Show all courses"
+      >
+        All
+      </button>
+      <button
+        type="button"
+        class="filter-btn"
+        data-category="AI"
+        aria-pressed="false"
+        aria-label="Filter courses by AI"
+      >
+        AI
+      </button>
+      <button
+        type="button"
+        class="filter-btn"
+        data-category="Web"
+        aria-pressed="false"
+        aria-label="Filter courses by Web"
+      >
+        Web
+      </button>
+      <button
+        type="button"
+        class="filter-btn"
+        data-category="Mobile"
+        aria-pressed="false"
+        aria-label="Filter courses by Mobile"
+      >
+        Mobile
+      </button>
+    </div>
+
+    <section id="course-grid" class="grid" aria-label="Course cards grid" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
