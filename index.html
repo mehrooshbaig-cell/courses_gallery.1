@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Course Gallery</title>
+   <script>
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.classList.add('dark'); // ya document.body.classList.add('dark') agar body pehle parse ho ya CSS selector match kare
+    }
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
