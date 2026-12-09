@@ -13,11 +13,10 @@ Course catalog and landing page built with HTML, CSS, JavaScript, and JSON for *
 
 ## Screenshots
 
-- **Lighthouse Audit (Before):** ![Lighthouse Before](screenshots/lighthouse-before.png)
-- **Lighthouse Audit (After):** ![Lighthouse After](screenshots/lighthouse-after.png)
+- **Lighthouse Audit (Before):** ![Lighthouse Before](lighthouse-before.png)
+- **Lighthouse Audit (After):** ![Lighthouse After](lighthouse-after.png)
 
 ## Live Demo & Repository
-
 
 - **Live Demo:** https://mehrooshbaig-cell.github.io/courses_gallery.1/
 - **Repository:** https://github.com/mehrooshbaig-cell/courses_gallery.1
