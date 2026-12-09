@@ -1,17 +1,23 @@
-# Course Gallery
+# SkillUp Academy — Course Gallery
 
-A responsive course gallery web application built with HTML, CSS, JavaScript, and JSON featuring category filtering, dark mode with `localStorage`, lazy-loaded images (`≤ 100 KB`), and accessibility features.
+Course catalog and landing page built with HTML, CSS, JavaScript, and JSON for **SkillUp Academy**, featuring category filtering, `localStorage`-persisted dark mode, compressed images (`≤ 100 KB`), lazy loading (`loading="lazy"`), and WCAG AA accessibility features.
 
-## Lighthouse Audit Results
+## Lighthouse Audit Results (Before vs. After)
 
-| Category | Score | Notes |
-| :--- | :---: | :--- |
-| **Performance** | `90` | Compressed images (`≤ 100 KB`) and `loading="lazy"` |
-| **Accessibility** | `100` | ARIA labels, focus outlines, and WCAG AA contrast |
-| **Best Practices** | `96` | Clean asset structure and valid markup |
-| **SEO** | `83` | Page title, semantic headings, and meta tags |
+| Category | Before | After | Notes |
+| :--- | :---: | :---: | :--- |
+| **Performance** | `79` | `90` | Compressed images (`≤ 100 KB`) and `loading="lazy"` |
+| **Accessibility** | `100` | `100` | ARIA labels, visible focus outlines, and WCAG AA contrast |
+| **Best Practices** | `96` | `96` | Clean structure and valid markup |
+| **SEO** | `91` | `83` | Page title, semantic headings, and meta tags |
+
+## Screenshots
+
+- **Lighthouse Audit (Before):** ![Lighthouse Before](screenshots/lighthouse-before.png)
+- **Lighthouse Audit (After):** ![Lighthouse After](screenshots/lighthouse-after.png)
 
 ## Live Demo & Repository
+
 
 - **Live Demo:** https://mehrooshbaig-cell.github.io/courses_gallery.1/
 - **Repository:** https://github.com/mehrooshbaig-cell/courses_gallery.1
