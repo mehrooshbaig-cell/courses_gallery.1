@@ -20,3 +20,9 @@ Course catalog and landing page built with HTML, CSS, JavaScript, and JSON for *
 
 - **Live Demo:** https://mehrooshbaig-cell.github.io/courses_gallery.1/
 - **Repository:** https://github.com/mehrooshbaig-cell/courses_gallery.1
+
+## Hand-over Note
+
+- **What was done:** Added `<meta name="description">`, verified compressed images (`≤ 100 KB`), lazy loading, dark mode, and accessibility features, and re-ran Lighthouse audits across local and live builds.
+- **Challenges faced:** Fixed the initial live SEO drop by adding the meta description, matched screenshot file names, and resolved an edit conflict after uploading files.
+- **What was left/skipped:** Left deletion of remaining screenshot files from the repository and extra cross-device/browser checks for later.
